@@ -1,0 +1,257 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9E5E5E57-A401-42A8-AD8D-48F58E022E12}|LMS.csproj|C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\pages\\public\\assignmentpersubject.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E5E5E57-A401-42A8-AD8D-48F58E022E12}|LMS.csproj|solutionrelative:pages\\public\\assignmentpersubject.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E5E5E57-A401-42A8-AD8D-48F58E022E12}|LMS.csproj|c:\\users\\user\\desktop\\lms_prot\\lms_prot\\lms\\homepage.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{9E5E5E57-A401-42A8-AD8D-48F58E022E12}|LMS.csproj|solutionrelative:homepage.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E5E5E57-A401-42A8-AD8D-48F58E022E12}|LMS.csproj|C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{9E5E5E57-A401-42A8-AD8D-48F58E022E12}|LMS.csproj|solutionrelative:web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E5E5E57-A401-42A8-AD8D-48F58E022E12}|LMS.csproj|c:\\users\\user\\desktop\\lms_prot\\lms_prot\\lms\\pages\\public\\chat.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{9E5E5E57-A401-42A8-AD8D-48F58E022E12}|LMS.csproj|solutionrelative:pages\\public\\chat.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E5E5E57-A401-42A8-AD8D-48F58E022E12}|LMS.csproj|C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\pages\\public\\course.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E5E5E57-A401-42A8-AD8D-48F58E022E12}|LMS.csproj|solutionrelative:pages\\public\\course.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E5E5E57-A401-42A8-AD8D-48F58E022E12}|LMS.csproj|C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\coursemanagement\\addcourse.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E5E5E57-A401-42A8-AD8D-48F58E022E12}|LMS.csproj|solutionrelative:coursemanagement\\addcourse.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E5E5E57-A401-42A8-AD8D-48F58E022E12}|LMS.csproj|C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\usermanagement\\adminmanagement\\addadmin.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E5E5E57-A401-42A8-AD8D-48F58E022E12}|LMS.csproj|solutionrelative:usermanagement\\adminmanagement\\addadmin.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E5E5E57-A401-42A8-AD8D-48F58E022E12}|LMS.csproj|C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\pages\\public\\ask.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E5E5E57-A401-42A8-AD8D-48F58E022E12}|LMS.csproj|solutionrelative:pages\\public\\ask.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E5E5E57-A401-42A8-AD8D-48F58E022E12}|LMS.csproj|C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\pages\\public\\courses.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E5E5E57-A401-42A8-AD8D-48F58E022E12}|LMS.csproj|solutionrelative:pages\\public\\courses.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E5E5E57-A401-42A8-AD8D-48F58E022E12}|LMS.csproj|C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\pages\\public\\courses.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{9E5E5E57-A401-42A8-AD8D-48F58E022E12}|LMS.csproj|solutionrelative:pages\\public\\courses.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E5E5E57-A401-42A8-AD8D-48F58E022E12}|LMS.csproj|C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\pages\\public\\assignmentpersubject.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{9E5E5E57-A401-42A8-AD8D-48F58E022E12}|LMS.csproj|solutionrelative:pages\\public\\assignmentpersubject.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E5E5E57-A401-42A8-AD8D-48F58E022E12}|LMS.csproj|C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\pages\\public\\assignment.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{9E5E5E57-A401-42A8-AD8D-48F58E022E12}|LMS.csproj|solutionrelative:pages\\public\\assignment.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E5E5E57-A401-42A8-AD8D-48F58E022E12}|LMS.csproj|C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\pages\\teachers\\teacherdashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E5E5E57-A401-42A8-AD8D-48F58E022E12}|LMS.csproj|solutionrelative:pages\\teachers\\teacherdashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E5E5E57-A401-42A8-AD8D-48F58E022E12}|LMS.csproj|C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\pages\\teachers\\addresource.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{9E5E5E57-A401-42A8-AD8D-48F58E022E12}|LMS.csproj|solutionrelative:pages\\teachers\\addresource.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\Web.config",
+              "RelativeDocumentMoniker": "Web.config",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\Web.config",
+              "RelativeToolTip": "Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-07-31T09:14:54.374Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomePage.aspx",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\HomePage.aspx",
+              "RelativeDocumentMoniker": "HomePage.aspx",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\HomePage.aspx",
+              "RelativeToolTip": "HomePage.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-04T14:02:22.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Chat.aspx",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\Pages\\Public\\Chat.aspx",
+              "RelativeDocumentMoniker": "Pages\\Public\\Chat.aspx",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\Pages\\Public\\Chat.aspx",
+              "RelativeToolTip": "Pages\\Public\\Chat.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-13T02:38:46.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AddAdmin.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\UserManagement\\AdminManagement\\AddAdmin.aspx.cs",
+              "RelativeDocumentMoniker": "UserManagement\\AdminManagement\\AddAdmin.aspx.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\UserManagement\\AdminManagement\\AddAdmin.aspx.cs",
+              "RelativeToolTip": "UserManagement\\AdminManagement\\AddAdmin.aspx.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAYwIYAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T15:35:02.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Course.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\Pages\\Public\\Course.aspx.cs",
+              "RelativeDocumentMoniker": "Pages\\Public\\Course.aspx.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\Pages\\Public\\Course.aspx.cs",
+              "RelativeToolTip": "Pages\\Public\\Course.aspx.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwCwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T10:11:43.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AssignmentPerSubject.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\Pages\\Public\\AssignmentPerSubject.aspx.cs",
+              "RelativeDocumentMoniker": "Pages\\Public\\AssignmentPerSubject.aspx.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\Pages\\Public\\AssignmentPerSubject.aspx.cs",
+              "RelativeToolTip": "Pages\\Public\\AssignmentPerSubject.aspx.cs",
+              "ViewState": "AgIAAOsAAAAAAAAAAAAEwPAAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T12:09:30.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddCourse.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\CourseManagement\\AddCourse.aspx.cs",
+              "RelativeDocumentMoniker": "CourseManagement\\AddCourse.aspx.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\CourseManagement\\AddCourse.aspx.cs",
+              "RelativeToolTip": "CourseManagement\\AddCourse.aspx.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAuwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T15:35:07.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Courses.aspx",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\Pages\\Public\\Courses.aspx",
+              "RelativeDocumentMoniker": "Pages\\Public\\Courses.aspx",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\Pages\\Public\\Courses.aspx",
+              "RelativeToolTip": "Pages\\Public\\Courses.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-31T15:33:35.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Ask.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\Pages\\Public\\Ask.aspx.cs",
+              "RelativeDocumentMoniker": "Pages\\Public\\Ask.aspx.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\Pages\\Public\\Ask.aspx.cs",
+              "RelativeToolTip": "Pages\\Public\\Ask.aspx.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwCEAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T15:23:48.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AssignmentPerSubject.aspx",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\Pages\\Public\\AssignmentPerSubject.aspx",
+              "RelativeDocumentMoniker": "Pages\\Public\\AssignmentPerSubject.aspx",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\Pages\\Public\\AssignmentPerSubject.aspx",
+              "RelativeToolTip": "Pages\\Public\\AssignmentPerSubject.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-31T11:12:34.24Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Courses.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\Pages\\Public\\Courses.aspx.cs",
+              "RelativeDocumentMoniker": "Pages\\Public\\Courses.aspx.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\Pages\\Public\\Courses.aspx.cs",
+              "RelativeToolTip": "Pages\\Public\\Courses.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T12:16:19.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AddResource.aspx",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\Pages\\Teachers\\AddResource.aspx",
+              "RelativeDocumentMoniker": "Pages\\Teachers\\AddResource.aspx",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\Pages\\Teachers\\AddResource.aspx",
+              "RelativeToolTip": "Pages\\Teachers\\AddResource.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-31T11:34:22.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TeacherDashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\Pages\\Teachers\\TeacherDashboard.aspx.cs",
+              "RelativeDocumentMoniker": "Pages\\Teachers\\TeacherDashboard.aspx.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\Pages\\Teachers\\TeacherDashboard.aspx.cs",
+              "RelativeToolTip": "Pages\\Teachers\\TeacherDashboard.aspx.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAgwFgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T15:19:45.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Assignment.aspx",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\Pages\\Public\\Assignment.aspx",
+              "RelativeDocumentMoniker": "Pages\\Public\\Assignment.aspx",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LMS_Prot\\LMS_Prot\\LMS\\Pages\\Public\\Assignment.aspx",
+              "RelativeToolTip": "Pages\\Public\\Assignment.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-31T11:12:01.035Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
